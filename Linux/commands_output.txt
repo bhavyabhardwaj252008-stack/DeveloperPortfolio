@@ -1,0 +1,69 @@
+### ls -la ~
+total 25189
+-rw-r--r-- 1 Bhavya 197121     6412 Oct  5 22:07 -1.14-windows.xml
+drwxr-xr-x 1 Bhavya 197121        0 Dec  4 13:25 .
+drwxr-xr-x 1 Bhavya 197121        0 Sep 19 20:38 ..
+drwxr-xr-x 1 Bhavya 197121        0 Oct 21 10:40 .arduinoIDE
+-rw-r--r-- 1 Bhavya 197121    12801 Dec  4 13:25 .bash_history
+drwxr-xr-x 1 Bhavya 197121        0 Nov 14 22:46 .copilot
+drwxr-xr-x 1 Bhavya 197121        0 Nov 20 14:10 .git
+-rw-r--r-- 1 Bhavya 197121       71 Nov 20 14:01 .gitconfig
+-rw-r--r-- 1 Bhavya 197121       13 Nov 20 14:10 .gitignore
+-rw-r--r-- 1 Bhavya 197121       26 Nov 27 15:36 .lesshst
+drwxr-xr-x 1 Bhavya 197121        0 Sep 20 22:42 .local
+drwxr-xr-x 1 Bhavya 197121        0 Oct 30 09:38 .vscode
+drwxr-xr-x 1 Bhavya 197121        0 Sep 21 20:42 .vscode-dictation
+drwxr-xr-x 1 Bhavya 197121        0 Sep 20 22:33 .vscode-shared
+drwxr-xr-x 1 Bhavya 197121        0 Sep 20 02:16 AppData
+drwxr-xr-x 1 Bhavya 197121        0 Oct 30 23:50 Apple
+lrwxrwxrwx 1 Bhavya 197121       31 Sep 20 02:16 Application Data -> /c/Users/Bhavya/AppData/Roaming
+lrwxrwxrwx 1 Bhavya 197121       59 Sep 20 02:16 Cookies -> /c/Users/Bhavya/AppData/Local/Microsoft/Windows/INetCookies
+drwxr-xr-x 1 Bhavya 197121        0 Oct  8 13:14 CrossDevice
+drwxr-xr-x 1 Bhavya 197121        0 Dec  4 13:32 DeveloperPortfolio
+drwxr-xr-x 1 Bhavya 197121        0 Sep 27 12:30 Documents
+drwxr-xr-x 1 Bhavya 197121        0 Nov 29 16:41 Downloads
+drwxr-xr-x 1 Bhavya 197121        0 Sep 20 02:16 Favorites
+drwxr-xr-x 1 Bhavya 197121        0 Sep 20 02:16 Links
+lrwxrwxrwx 1 Bhavya 197121       29 Sep 20 02:16 Local Settings -> /c/Users/Bhavya/AppData/Local
+-rw-r--r-- 1 Bhavya 197121      602 Nov 27 14:49 MARKDOWN_GUIDE.md
+drwxr-xr-x 1 Bhavya 197121        0 Oct 30 23:39 Music
+lrwxrwxrwx 1 Bhavya 197121       25 Sep 20 02:16 My Documents -> /c/Users/Bhavya/Documents
+-rw-r--r-- 1 Bhavya 197121 16777216 Dec  4 12:51 NTUSER.DAT
+-rw-r--r-- 1 Bhavya 197121    65536 Sep 20 02:16 NTUSER.DAT{7cb36796-2c5a-11f1-b210-ec3a56a144bd}.TM.blf
+-rw-r--r-- 1 Bhavya 197121   524288 Sep 20 02:16 NTUSER.DAT{7cb36796-2c5a-11f1-b210-ec3a56a144bd}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Bhavya 197121   524288 Sep 20 02:16 NTUSER.DAT{7cb36796-2c5a-11f1-b210-ec3a56a144bd}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 Bhavya 197121       67 Sep 20 02:16 NetHood -> /c/Users/Bhavya/AppData/Roaming/Microsoft/Windows/Network Shortcuts
+drwxr-xr-x 1 Bhavya 197121        0 Dec  4 12:53 OneDrive
+lrwxrwxrwx 1 Bhavya 197121       67 Sep 20 02:16 PrintHood -> /c/Users/Bhavya/AppData/Roaming/Microsoft/Windows/Printer Shortcuts
+-rw-r--r-- 1 Bhavya 197121     1503 Nov 27 14:50 README.md
+lrwxrwxrwx 1 Bhavya 197121       56 Sep 20 02:16 Recent -> /c/Users/Bhavya/AppData/Roaming/Microsoft/Windows/Recent
+drwxr-xr-x 1 Bhavya 197121        0 Sep 20 02:16 Saved Games
+drwxr-xr-x 1 Bhavya 197121        0 Sep 19 20:38 Searches
+lrwxrwxrwx 1 Bhavya 197121       56 Sep 20 02:16 SendTo -> /c/Users/Bhavya/AppData/Roaming/Microsoft/Windows/SendTo
+lrwxrwxrwx 1 Bhavya 197121       60 Sep 20 02:16 Start Menu -> /c/Users/Bhavya/AppData/Roaming/Microsoft/Windows/Start Menu
+lrwxrwxrwx 1 Bhavya 197121       59 Sep 20 02:16 Templates -> /c/Users/Bhavya/AppData/Roaming/Microsoft/Windows/Templates
+drwxr-xr-x 1 Bhavya 197121        0 Nov 18 15:27 Videos
+drwxr-xr-x 1 Bhavya 197121        0 Sep 22 14:44 ansel
+-rw-r--r-- 1 Bhavya 197121        0 Nov 20 13:30 cd
+drwxr-xr-x 1 Bhavya 197121        0 Nov 20 13:31 cse103_lab
+-rw-r--r-- 1 Bhavya 197121        0 Nov 20 13:29 filename.txt
+-rw-r--r-- 1 Bhavya 197121       22 Nov 20 14:10 main.py
+-rw-r--r-- 1 Bhavya 197121  4132864 Sep 20 02:16 ntuser.dat.LOG1
+-rw-r--r-- 1 Bhavya 197121  3670016 Sep 20 02:16 ntuser.dat.LOG2
+-rw-r--r-- 1 Bhavya 197121       20 Sep 20 02:16 ntuser.ini
+
+### ps aux | head -10
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     1906    1877    1877      29996  pty0      197609 13:32:23 /usr/bin/bash
+     1877    1813    1877      26772  pty0      197609 13:32:05 /usr/bin/bash
+     1813    1812    1813      11388  pty0      197609 13:25:25 /usr/bin/bash
+     1907    1877    1877      31752  pty0      197609 13:32:23 /usr/bin/head
+     1908    1906    1877       9212  pty0      197609 13:32:23 /usr/bin/ps
+     1812       1    1812      20468  ?         197609 13:25:25 /usr/bin/mintty
+
+### df -h
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  476G  360G  117G  76% /
+
+### free -h (memory usage)
+Total: 15.6 GB  Free: 4.1 GB
