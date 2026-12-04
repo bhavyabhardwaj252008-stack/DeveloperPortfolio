@@ -8,7 +8,7 @@ Beginner Developer Ecosystem Portfolio by Bhavya (2601730019), K.R. Mangalam Uni
 - **Portfolio/** - resume.pdf and learning_roadmap.md (Q4)
 - **Screenshots/** - supporting screenshots
 
-Links: [GitHub](https://github.com/bhavyabhardwaj252008-stack) | [LinkedIn](https://www.linkedin.com/in/your-handle) | [Live site](https://bhavyabhardwaj252008-stack.github.io/DeveloperPortfolio)
+Links: [GitHub](https://github.com/bhavyabhardwaj252008-stack) | [LinkedIn](https://www.linkedin.com/in/YOUR-REAL-HANDLE) | [Live site](https://bhavyabhardwaj252008-stack.github.io/DeveloperPortfolio)
 
 ## Screenshots
 ![Backup demo](Screenshots/backup_demo.png)
