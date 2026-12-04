@@ -1,0 +1,9 @@
+===== Bhavya | 2601730019 | Fri Dec  4 13:32:25 IST 2026 =====
+CPU Model : 13th Gen Intel(R) Core(TM) i5-13450HX
+CPU Cores : 10
+Memory    : Total 15.6 GB, Used 11.6 GB
+--- Top 3 processes by CPU ---
+msedgewebview2 (CPU 258.5s)
+brave (CPU 237.1s)
+msedgewebview2 (CPU 197.3s)
+Report generated successfully.
