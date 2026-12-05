@@ -2,9 +2,9 @@
 
 Beginner Developer Ecosystem Portfolio by Bhavya (Roll No. 2601730019), K.R. Mangalam University. It shows the work from all four labs: Linux, shell scripting, Git and APIs, and a professional portfolio.
 
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: YOUR_LINKEDIN_URL
-- Live site: https://YOUR_USERNAME.github.io/DeveloperPortfolio
+- GitHub: https://github.com/bhavyabhardwaj252008-stack
+- LinkedIn: https://www.linkedin.com/in/bhavya-bhardwaj-810b4742b/
+- Live site: https://bhavyabhardwaj252008-stack.github.io/DeveloperPortfolio
 
 ## Sections
 
