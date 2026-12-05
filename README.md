@@ -1,16 +1,24 @@
 # DeveloperPortfolio
 
-Beginner Developer Ecosystem Portfolio by Bhavya (2601730019), K.R. Mangalam University.
+Beginner Developer Ecosystem Portfolio by Bhavya (Roll No. 2601730019), K.R. Mangalam University. It shows the work from all four labs: Linux, shell scripting, Git and APIs, and a professional portfolio.
 
-- **Linux/** - system profile, binary conversion, command outputs (Q1)
-- **ShellScripts/** - sysinfo.sh and backup.sh (Q2)
-- **API/** - GitHub and JSONPlaceholder responses, api_summary.md (Q3)
-- **Portfolio/** - resume.pdf and learning_roadmap.md (Q4)
-- **Screenshots/** - supporting screenshots
+- GitHub: https://github.com/YOUR_USERNAME
+- LinkedIn: YOUR_LINKEDIN_URL
+- Live site: https://YOUR_USERNAME.github.io/DeveloperPortfolio
 
-Links: [GitHub](https://github.com/bhavyabhardwaj252008-stack) | [LinkedIn](https://www.linkedin.com/in/bhavya-bhardwaj-810b4742b/) | [Live site](https://bhavyabhardwaj252008-stack.github.io/DeveloperPortfolio)
+## Sections
+
+| Folder | Question | Contents |
+|--------|----------|----------|
+| `Linux/` | Q1 | System profile, binary conversion, Linux command outputs |
+| `ShellScripts/` | Q2 | `sysinfo.sh` and `backup.sh` with sample output |
+| `API/` | Q3 | GitHub and JSONPlaceholder JSON, Python script, API summary |
+| `Portfolio/` | Q4 | Resume PDF and learning roadmap |
+| `Screenshots/` | All | Supporting screenshots |
 
 ## Screenshots
-![Backup demo](Screenshots/backup_demo.png)
+
+![Linux command outputs](Screenshots/q1_linux_outputs.png)
+![Backup script demo](Screenshots/backup_demo.png)
 ![GitHub profile](Screenshots/github_profile.png)
 ![LinkedIn profile](Screenshots/linkedin_profile.png)
