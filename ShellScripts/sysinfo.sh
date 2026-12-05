@@ -1,10 +1,38 @@
 #!/bin/bash
-# Author: Bhavya (2601730019)
-p() { powershell.exe -NoProfile -Command "$1" | tr -d '\r'; }
-echo "===== Bhavya | 2601730019 | $(date) ====="
-echo "CPU Model : $(p '(Get-CimInstance Win32_Processor | Select-Object -First 1).Name')"
-echo "CPU Cores : $(p '(Get-CimInstance Win32_Processor | Measure-Object NumberOfCores -Sum).Sum')"
-echo "Memory    : Total $(p '[math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory/1GB,1)') GB, Used $(p '$o=Get-CimInstance Win32_OperatingSystem; [math]::Round(($o.TotalVisibleMemorySize-$o.FreePhysicalMemory)/1MB,1)') GB"
-echo "--- Top 3 processes by CPU ---"
-p 'Get-Process | Sort-Object CPU -Descending | Select-Object -First 3 | ForEach-Object { $_.ProcessName + " (CPU " + [math]::Round($_.CPU,1) + "s)" }'
-echo "Report generated successfully."
+# Author: Bhavya Bhardwaj (Roll No. 2601730019)
+export PATH="$PATH:/c/Windows/System32/WindowsPowerShell/v1.0"
+
+echo '=============================================='
+echo " SYSTEM INFORMATION REPORT"
+echo " Name: Bhavya Bhardwaj | Roll No: 2601730019 | Date: $(date)"
+echo '=============================================='
+
+echo
+echo '[CPU]'
+if command -v lscpu > /dev/null 2>&1; then
+  lscpu | grep -E 'Model name|^CPU[(]s[)]|^Core[(]s[)] per socket'
+else
+  echo "Model: $(grep -m1 'model name' /proc/cpuinfo | cut -d: -f2 | xargs)"
+  echo "Cores (logical): $(nproc)"
+fi
+
+echo
+echo '[MEMORY]'
+if command -v free > /dev/null 2>&1; then
+  free -h | awk '/^Mem:/ {print "Total: " $2 "  Used: " $3}'
+else
+  awk -v CONVFMT=%.1f '/^MemTotal/ {t=$2} /^MemFree/ {f=$2} END {print "Total: " t/1048576 " GB  Used: " (t-f)/1048576 " GB"}' /proc/meminfo
+fi
+
+echo
+echo '[TOP 3 PROCESSES BY CPU]'
+if [ "$(uname -s)" = "Linux" ]; then
+  ps aux | sort -nrk 3,3 | head -3
+else
+  powershell.exe -NoProfile -Command 'Get-Process | Sort-Object CPU -Descending | Select-Object -First 3 Name,Id,CPU | Format-Table -AutoSize' | tr -d '\r'
+fi
+
+echo
+echo '=============================================='
+echo ' Report generated successfully.'
+echo '=============================================='
