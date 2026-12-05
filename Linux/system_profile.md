@@ -2,13 +2,13 @@
 
 | Component | Specification |
 |-----------|---------------|
-| CPU Model | 13th Gen Intel(R) Core(TM) i5-13450HX |
-| CPU Cores | 10 |
-| Total RAM | 15.6 GB |
-| Available RAM | 4.1 GB |
-| Primary Storage | 477 GB (SSD) |
-| Operating System | Microsoft Windows 11 Home Single Language |
-| Kernel Version | 3.6.10-5a1665c8.x86_64 |
+| CPU Model | REPLACE |
+| CPU Cores | REPLACE (physical / logical) |
+| Total RAM | REPLACE GB |
+| Available RAM | REPLACE GB |
+| Primary Storage | REPLACE (size, SSD or HDD) |
+| Operating System | REPLACE |
+| Kernel / Version | REPLACE (from uname -a) |
 
 ## Binary Number Representation
 
@@ -24,15 +24,19 @@
 | 6 | 2 / 2 | 1 | 0 |
 | 7 | 1 / 2 | 0 | 1 |
 
-Reading the remainders bottom to top: **75 = 1001011** in binary.
+Reading the remainders from bottom to top: **75 (decimal) = 1001011 (binary)**.
+
+Check: 64 + 8 + 2 + 1 = 75.
 
 ### Binary 110101 to decimal (positional weights)
 
 | Bit | 1 | 1 | 0 | 1 | 0 | 1 |
 |-----|---|---|---|---|---|---|
-| Weight | 2^5=32 | 2^4=16 | 2^3=8 | 2^2=4 | 2^1=2 | 2^0=1 |
+| Weight | 2^5 = 32 | 2^4 = 16 | 2^3 = 8 | 2^2 = 4 | 2^1 = 2 | 2^0 = 1 |
+| Value | 32 | 16 | 0 | 4 | 0 | 1 |
 
-32 + 16 + 0 + 4 + 0 + 1 = **53**
+32 + 16 + 0 + 4 + 0 + 1 = **53**, so 110101 (binary) = 53 (decimal).
 
 ### Why binary?
-Computers use binary because their circuits have two reliable states (on/off), which makes hardware simple, fast and resistant to noise.
+
+Computers use binary because digital circuits only have to tell two voltage states (on and off) apart, which keeps hardware simple, fast and reliable.
